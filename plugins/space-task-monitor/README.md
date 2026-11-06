@@ -61,7 +61,9 @@ plugins/space-task-monitor/
 
 ## 状态
 
-v0.1.0：骨架 ✅ ｜ 渲染引擎 ✅ ｜ 数据层 ✅ ｜ 薄技能 + 调度模板 ✅ ｜ E2E 验证 ✅ ｜ 分发注册 ✅
+v0.1.1：骨架 ✅ ｜ 渲染引擎 ✅ ｜ 数据层 ✅ ｜ 薄技能 + 调度模板 ✅ ｜ E2E 验证 ✅ ｜ 分发注册 ✅
+
+> v0.1.1 修复：tab 角标误把 `dropped` 计为未完成（计数桶排除终态 + `--self-check` 口径自检）；`.wsgrid` 的 `1fr` 最小尺寸导致长内容溢出（改 `minmax(0,1fr)` + `min-width:0`）。
 
 ## License
 

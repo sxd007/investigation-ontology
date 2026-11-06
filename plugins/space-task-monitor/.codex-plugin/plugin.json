@@ -1,6 +1,6 @@
 {
   "name": "space-task-monitor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Workspace task board and cross-workspace fleet monitoring — per-space project/task cards plus cross-space rollup for Codex.",
   "author": {
     "name": "Alpha Shen",
